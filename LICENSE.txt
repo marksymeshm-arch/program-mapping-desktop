@@ -1,0 +1,7 @@
+Program Mapping & Gap Analysis Tool
+Copyright (c) 2026 Mark Symes. All rights reserved.
+
+REPLACE THIS FILE WITH YOUR END USER LICENCE AGREEMENT BEFORE YOU SELL THE APP.
+The installer shows this text and asks the user to accept it.
+
+The bundled IBM Plex and Saira Condensed fonts are used under the SIL Open Font Licence 1.1 (see licenses/ in the install folder).

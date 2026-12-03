@@ -1,0 +1,17 @@
+{
+  "name": "program-mapping-desktop",
+  "version": "4.5.16",
+  "private": true,
+  "description": "Windows desktop app for the Program Mapping & Gap Analysis Tool",
+  "scripts": {
+    "prepare-ui": "node scripts/prepare-ui.mjs",
+    "set-version": "node scripts/set-version.mjs",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "icons": "tauri icon icon-source/app-icon.png",
+    "test": "node scripts/prepare-ui.mjs && cd src-tauri && cargo test"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.6"
+  }
+}

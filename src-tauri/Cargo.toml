@@ -1,0 +1,39 @@
+[package]
+name = "program-mapping"
+version = "4.5.16"
+description = "Program Mapping & Gap Analysis Tool"
+authors = ["Mark Symes"]
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "program_mapping_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7", features = [] }
+serde_json = "1"
+
+[dependencies]
+tauri = { version = "2.12", features = [] }
+tauri-plugin-dialog = "2.8"
+tauri-plugin-opener = "2.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+dunce = "1"
+ed25519-dalek = "2"
+sha2 = "0.10"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
